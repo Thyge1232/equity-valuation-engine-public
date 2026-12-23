@@ -1,0 +1,4 @@
+{
+  "include": ["engine", "audit", "ingestion", "tests", "app.py"],
+  "exclude": ["**/__pycache__", "engine/data"]
+}

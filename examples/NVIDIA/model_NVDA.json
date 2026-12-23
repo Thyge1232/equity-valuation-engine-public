@@ -1,0 +1,234 @@
+{
+  "engine_version": "3.2",
+  "track": "I",
+  "ticker": "NVDA",
+  "company": "NVIDIA Corp.",
+  "currency": "USD",
+  "analysis_date": "2026-12-10",
+  "spot_price": 123.28,
+  "diluted_shares": 24287.0,
+  "beta": 1.4,
+  "erp": 0.0475,
+  "cost_of_debt_pretax": 0.045,
+  "statutory_tax_rate": 0.21,
+  "accounting_standard": "US_GAAP",
+  "interest_paid_in_cfo": true,
+  "allow_fy_as_ttm": false,
+  "sbc_treatment": "cashflow",
+  "fy": {
+    "label": "FY2026",
+    "period_end": "2026-01-25",
+    "revenue": 215938.0,
+    "ebit": 130387.0,
+    "ebt": 141450.0,
+    "tax": 21383.0,
+    "net_income": 120067.0,
+    "cfo": 102718.0,
+    "capex": 6042.0,
+    "sbc": 6386.0,
+    "da": 2843.0,
+    "interest_paid": 259.0,
+    "interest_income": 2300.0,
+    "buybacks": 40086.0,
+    "dividends": 974.0,
+    "acquisitions": 1535.0,
+    "other_income_net": 9022.0,
+    "capitalized_software": 0.0,
+    "weighted_average_diluted_shares": 24514.0,
+    "cogs": 62475.0
+  },
+  "ytd_current": {
+    "label": "9M FY2027",
+    "revenue": 293681.0,
+    "ebit": 194791.0,
+    "ebt": 220427.0,
+    "tax": 37130.0,
+    "net_income": 183297.0,
+    "cfo": 122675.0,
+    "capex": 8856.0,
+    "sbc": 6042.0,
+    "da": 3378.0,
+    "buybacks": 61166.0,
+    "dividends": 12316.0,
+    "acquisitions": 3031.0,
+    "other_income_net": 25636.0,
+    "weighted_average_diluted_shares": 24287.0,
+    "cogs": 73705.0
+  },
+  "ytd_prior": {
+    "label": "9M FY2026",
+    "revenue": 147811.0,
+    "ebit": 86088.0,
+    "ebt": 91052.0,
+    "tax": 13945.0,
+    "net_income": 77107.0,
+    "cfo": 66530.0,
+    "capex": 4758.0,
+    "sbc": 4753.0,
+    "da": 2031.0,
+    "buybacks": 36271.0,
+    "dividends": 732.0,
+    "acquisitions": 1370.0,
+    "other_income_net": 4964.0,
+    "weighted_average_diluted_shares": 24542.0,
+    "cogs": 45441.0
+  },
+  "balance": {
+    "period_end": "2026-10-25",
+    "cash_and_st_investments": 53512.0,
+    "total_debt": 32371.0,
+    "operating_leases": 5777.0,
+    "pension_deficit": 0.0,
+    "preferred_stock": 0.0,
+    "supplier_finance_programs": 0.0,
+    "equity": 266666.0,
+    "goodwill": 26451.0,
+    "intangibles": 4056.0,
+    "net_ppe_current": 19227.0,
+    "net_ppe_prior": 10383.0,
+    "had_goodwill_impairment": false,
+    "fixed_costs_30_days": null,
+    "accounts_receivable": 81033.0,
+    "inventory": 39724.0,
+    "accounts_payable": 21074.0,
+    "shares_outstanding_current": 24063.0,
+    "marketable_equity_securities": 44219.0,
+    "non_marketable_securities": 65528.0
+  },
+  "valuation": {
+    "spot_multiple": 17.9193,
+    "time_horizon_years": 2,
+    "buy_limit": null,
+    "scenarios": {
+      "bull": {
+        "probability": 0.25,
+        "eps": 9.0679,
+        "exit_multiple": 38.7526
+      },
+      "base": {
+        "probability": 0.5,
+        "eps": 9.0679,
+        "exit_multiple": 33.2165
+      },
+      "bear": {
+        "probability": 0.25,
+        "eps": 9.0679,
+        "exit_multiple": 22.1444,
+        "begrundelse": {
+          "mangler": {
+            "grund_id": "KILDE_MANGLER_DRIVER",
+            "note": "modellens bear-blok er rene tal (eps, exit_multiple, probability) og naevner ingen driver; tallene kan ikke navngive en aarsag."
+          }
+        }
+      }
+    },
+    "historical_median_multiple_5y": 36.53,
+    "historical_median_multiple_kilde": "5-aars median P/E FY2022, FY2023, FY2024, FY2025, FY2026 (GAAP, udvandet EPS, splitjusteret efter filed-dato; FY2017-FY2019 delt med 40, FY2020-FY2022 delt med 10) = 51.29, skaleret x0.7122 til modellens EPS-grundlag (spot_multiple 30.84 / GAAP-P/E i dag 43.30, afvigelse -28.8%) = 36.53."
+  },
+  "dcf": {
+    "phase1": {
+      "years": 5,
+      "growth": 0.1442
+    },
+    "phase2": {
+      "years": 5,
+      "growth": 0.0846
+    },
+    "terminal_g": 0.025
+  },
+  "base_case": {
+    "years": 2,
+    "revenue": 346658.0,
+    "ebit": 226070.0,
+    "historical_max_ebit_margin": 0.65,
+    "industry_type": "semiconductors"
+  },
+  "risk_scores": {
+    "accounting": 2.0,
+    "balance": 1.5,
+    "structural": 4.0
+  },
+  "risk_score_rationale": {
+    "accounting": "Fremragende transparens og minimal goodwill, men høje forudbetalinger og lagerbinding på avancerede noder.",
+    "balance": "Ekstrem likviditet med $85B i kasse/værdipapirer og minimal gæld på $12B.",
+    "structural": "Kunde-koncentration hos hyperscalers der udvikler egne ASIC chips, samt geopolitisk Taiwan/TSMC-risiko."
+  },
+  "three_year": {
+    "cfo_sum": 260000.0,
+    "net_income_sum": 220000.0,
+    "buybacks_sum": 70000.0,
+    "fcf_sum": 225000.0,
+    "net_debt_change": -35000.0,
+    "diluted_shares_3y_ago": 24900.0
+  },
+  "beta_source": "Bloomberg 5Y månedlig mod S&P 500 (september 2026)",
+  "eps_basis_note": "Spot multiple 30.84x matcher normaliseret kerne-EPS på $6,88.",
+  "maintenance_capex": 2843.0,
+  "maintenance_capex_basis": "capex 7.354 minus vaekst i net PP&E 3.902 (10.383 -> 14.285)",
+  "investment_cycle_flag": true,
+  "dual_valuation_override_reason": "Høje forudbetalinger til TSMC/SK Hynix for CoWoS og HBM3e kapacitet forskyder kortsigtet FCF.",
+  "formal_rating": null,
+  "peer_median_multiple": 37.29,
+  "spot_price_date": "2026-12-16",
+  "entity_type": "corporate",
+  "kvartal": {
+    "raa": 77520.0,
+    "enhed_raa": "USD mio.",
+    "skala": 1.0,
+    "vaerdi": 77520.0,
+    "enhed": "USD mio.",
+    "periode": "3 mdr. ended 2026-10-25 (Q3 FY2027)",
+    "linje": "Operating income",
+    "kilde": "10Q_NVDA_Q4_2026.md:20 (sha256 47863fb6e832801387bfb26adc1df99d6de0163e64a750ef791f3b72f7333581)"
+  },
+  "entity_type_kilde": "10K_NVDA_FY2026.md:10 (Revenue; sha256 ef6189432c60)",
+  "peer_set": {
+    "navn": "branche",
+    "branche": "Semiconductor",
+    "regel": "B07's kortlægning: selskabet ligger i denne Damodaran-brancherække (samme tabel som BETA_BRANCHE_PR_TICKER)",
+    "begrundelse": "GPU/acceleratorer, fabless",
+    "kilde": "Damodaran-tabeller: Forward PE (sha256 b950de7f59cea946...) og Unlevered beta corrected for cash (sha256 10993bab71504e24...)",
+    "antal_peers": 66,
+    "andel_profitable": 0.3788,
+    "median": 37.29,
+    "median_kolonne": "Forward PE",
+    "beta_unlevered": 1.5,
+    "spredning_beta": {
+      "hilo_risk": 0.544,
+      "std_eq_pct": 55.83,
+      "std_ebit_10aar_pct": 41.94
+    },
+    "spredning_multipel": null,
+    "forbehold": [
+      "pedata.html har ingen spredningskolonne for multippler (9 aggregatkolonner, målt 27-09-2026); spredning_multipel er derfor null"
+    ]
+  },
+  "cyclical": {
+    "er_cyklisk": true,
+    "fase": "top",
+    "historik_aar": 9,
+    "normaliseret_eps": 3.24974,
+    "begrundelse": "10-aars spaend 46.8 pp, 0 aar med negativt driftsresultat, maalt 29-09-2026"
+  },
+  "beta_branche": "Semiconductor",
+  "splits": [
+    [
+      "2021-07-20",
+      4.0
+    ],
+    [
+      "2024-06-10",
+      10.0
+    ]
+  ],
+  "xbrl_exceptions": {
+    "fy.interest_paid": {
+      "reason": "InterestPaidNet findes kun til og med FY2025, ikke FY2026; InterestExpenseNonoperating må aldrig bruges.",
+      "period_end": "2026-01-25"
+    },
+    "balance.shares_outstanding_current": {
+      "reason": "dei:EntityCommonStockSharesOutstanding er cover-page-afrundet 24.000 mio. mod modellens 24.063; løs tolerance er ikke tilladt.",
+      "period_end": "2026-10-25"
+    }
+  }
+}

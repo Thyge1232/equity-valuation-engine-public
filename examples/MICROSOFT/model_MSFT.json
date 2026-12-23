@@ -1,0 +1,255 @@
+{
+  "felt_status": {
+    "fy.interest_income": {
+      "status": "IKKE_RAPPORTERET",
+      "regel": "RAEKKEN_FINDES_IKKE",
+      "belag": "selskabets udtraek baerer ingen saadan TABELRAEKKE - soegt: 'interest income', 'net interest income', 'interest revenue', 'interest and other income', 'interest and dividend income' i 10K_MSFT_FY2026.md, 10Q_MSFT_Q1_2026.md - 0 traef, og intet pejlemaerke; udtraekket baerer i stedet 10K_MSFT_FY2026.md:161 ('- **Betalt rente** findes IKKE i nogen tabel i dokumentet, men staar i loebende tekst med et beloeb: “Cash pai')",
+      "soegt": [
+        "interest income",
+        "net interest income",
+        "interest revenue",
+        "interest and other income",
+        "interest and dividend income"
+      ],
+      "raekker": [],
+      "filer": [
+        "10K_MSFT_FY2026.md",
+        "10Q_MSFT_Q1_2026.md"
+      ]
+    }
+  },
+  "engine_version": "3.2",
+  "track": "I",
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "currency": "USD",
+  "analysis_date": "2026-09-17",
+  "spot_price": 422.29,
+  "diluted_shares": 7446.0,
+  "beta": 1.05,
+  "erp": 0.0475,
+  "cost_of_debt_pretax": 0.045,
+  "statutory_tax_rate": 0.21,
+  "accounting_standard": "US_GAAP",
+  "interest_paid_in_cfo": true,
+  "allow_fy_as_ttm": true,
+  "sbc_treatment": "cashflow",
+  "fy": {
+    "label": "FY2026",
+    "period_end": "2026-06-30",
+    "revenue": 331839.0,
+    "ebit": 155237.0,
+    "ebt": 165934.0,
+    "tax": 32185.0,
+    "net_income": 133749.0,
+    "cfo": 182935.0,
+    "capex": 115948.0,
+    "sbc": 12405.0,
+    "da": 38534.0,
+    "interest_paid": 1500.0,
+    "interest_income": null,
+    "buybacks": 22271.0,
+    "dividends": 26445.0,
+    "acquisitions": 1743.0,
+    "other_income_net": 10697.0,
+    "capitalized_software": 0.0,
+    "weighted_average_diluted_shares": 7453.0,
+    "cogs": 106374.0
+  },
+  "balance": {
+    "period_end": "2026-09-30",
+    "cash_and_st_investments": 64509.0,
+    "total_debt": 35481.0,
+    "operating_leases": 21719.0,
+    "pension_deficit": 0.0,
+    "preferred_stock": 0.0,
+    "supplier_finance_programs": 0.0,
+    "equity": 470509.0,
+    "goodwill": 119646.0,
+    "intangibles": 17751.0,
+    "net_ppe_current": 346844.0,
+    "net_ppe_prior": 313076.0,
+    "had_goodwill_impairment": false,
+    "fixed_costs_30_days": null,
+    "accounts_receivable": 62084.0,
+    "inventory": 1835.0,
+    "accounts_payable": 42625.0
+  },
+  "valuation": {
+    "spot_multiple": 24.3566,
+    "time_horizon_years": 2,
+    "buy_limit": null,
+    "scenarios": {
+      "bull": {
+        "probability": 0.25,
+        "eps": 20.986,
+        "exit_multiple": 35.4848
+      },
+      "base": {
+        "probability": 0.5,
+        "eps": 20.986,
+        "exit_multiple": 31.3449
+      },
+      "bear": {
+        "probability": 0.25,
+        "eps": 20.986,
+        "exit_multiple": 26.0222,
+        "begrundelse": {
+          "mangler": {
+            "grund_id": "KILDE_MANGLER_DRIVER",
+            "note": "modellens bear-blok er rene tal (eps, exit_multiple, probability) og naevner ingen driver; tallene kan ikke navngive en aarsag."
+          }
+        }
+      }
+    },
+    "historical_median_multiple_5y": 35.18,
+    "historical_median_multiple_kilde": "5-aars median P/E FY2022, FY2023, FY2024, FY2025, FY2026 (GAAP, udvandet EPS fra regnskabshistorik_MSFT.json, kurs fra raw_lukkekurs i historiske_kurser.csv) = 35.18, ikke skaleret (ikke skaleret: afvigelsen er +3.5% (<= +/-15%))"
+  },
+  "dcf": {
+    "phase1": {
+      "years": 5,
+      "growth": 0.0941233
+    },
+    "phase2": {
+      "years": 5,
+      "growth": 0.059562
+    },
+    "terminal_g": 0.025
+  },
+  "base_case": {
+    "years": 2,
+    "revenue": 363073.0,
+    "ebit": 169849.0,
+    "historical_max_ebit_margin": 0.48,
+    "industry_type": "software"
+  },
+  "risk_scores": {
+    "accounting": 1.5,
+    "balance": 1.0,
+    "structural": 2.0
+  },
+  "risk_score_rationale": {
+    "accounting": "Branchens guldstandard for konservativ regnskabshygiejne (AAA-rated).",
+    "balance": "Nettokasse og $145B i operationelt cash flow giver ubetinget balance-sikkerhed.",
+    "structural": "Suveræn voldgrav i M365, Azure, Windows og enterprise software, dog afhængighed af OpenAI."
+  },
+  "three_year": {
+    "cfo_sum": 380000.0,
+    "net_income_sum": 320000.0,
+    "buybacks_sum": 65000.0,
+    "fcf_sum": 230000.0,
+    "net_debt_change": -15000.0,
+    "diluted_shares_3y_ago": 7550.0
+  },
+  "beta_source": "Bloomberg 5Y månedlig mod S&P 500 (september 2026)",
+  "eps_basis_note": "Spot multiple 28.81x matcher FY2026 GAAP og kerne-EPS på $17,34.",
+  "maintenance_capex": 38534.0,
+  "maintenance_capex_basis": "capex 58.000 minus vaekst i net PP&E 30.000 (130.000 -> 160.000)",
+  "investment_cycle_flag": true,
+  "dual_valuation_override_reason": "Azure AI datacenter og GPU leasing forpligtelser dæmper FCF relativt til normaliseret driftsindtjening.",
+  "formal_rating": null,
+  "peer_median_multiple": 34.13,
+  "spot_price_date": "2026-12-16",
+  "entity_type": "corporate",
+  "kvartal": {
+    "raa": 45915.0,
+    "enhed_raa": "USD mio.",
+    "skala": 1.0,
+    "vaerdi": 45915.0,
+    "enhed": "USD mio.",
+    "periode": "3 mdr. ended 2026-09-30 (Q1 FY2027)",
+    "linje": "Operating income",
+    "kilde": "10Q_MSFT_Q3_2026.md:26 (sha256 6fd53ef3978c072c6038343fc514031464177691d96b97c16c7f00133fde90c1)"
+  },
+  "entity_type_kilde": "10K_MSFT_FY2026.md:12 (Revenue:; sha256 46f140cf67ea)",
+  "peer_set": {
+    "navn": "branche",
+    "branche": "Software (System & Application)",
+    "regel": "B07's kortlægning: selskabet ligger i denne Damodaran-brancherække (samme tabel som BETA_BRANCHE_PR_TICKER)",
+    "begrundelse": "Windows/Office/Azure",
+    "kilde": "Damodaran-tabeller: Forward PE (sha256 b950de7f59cea946...) og Unlevered beta corrected for cash (sha256 10993bab71504e24...)",
+    "antal_peers": 309,
+    "andel_profitable": 0.2977,
+    "median": 34.13,
+    "median_kolonne": "Forward PE",
+    "beta_unlevered": 1.25,
+    "spredning_beta": {
+      "hilo_risk": 0.5741,
+      "std_eq_pct": 56.79,
+      "std_ebit_10aar_pct": 48.63
+    },
+    "spredning_multipel": null,
+    "forbehold": [
+      "pedata.html har ingen spredningskolonne for multippler (9 aggregatkolonner, målt 27-09-2026); spredning_multipel er derfor null"
+    ]
+  },
+  "cyclical": {
+    "er_cyklisk": true,
+    "fase": "top",
+    "historik_aar": 10,
+    "normaliseret_eps": 14.66194,
+    "begrundelse": "10-aars spaend 16.7 pp, 0 aar med negativt driftsresultat, maalt 29-09-2026"
+  },
+  "beta_branche": "Software (System & Application)",
+  "splits": [],
+  "ytd_current": {
+    "label": "Q1 FY2027 (ended 2026-09-30)",
+    "revenue": 92279.0,
+    "ebit": 45915.0,
+    "ebt": 45953.0,
+    "tax": 9324.0,
+    "net_income": 36629.0,
+    "cfo": 58000.0,
+    "capex": 39367.0,
+    "sbc": 3134.0,
+    "da": 11744.0,
+    "buybacks": 4379.0,
+    "acquisitions": 397.0,
+    "weighted_average_diluted_shares": 7446.0,
+    "cogs": 29720.0,
+    "interest_paid": null
+  },
+  "ytd_prior": {
+    "label": "Q1 FY2026 (ended 2025-09-30)",
+    "revenue": 77673.0,
+    "ebit": 37961.0,
+    "ebt": 34301.0,
+    "tax": 6554.0,
+    "net_income": 27747.0,
+    "cfo": 45057.0,
+    "capex": 19394.0,
+    "sbc": 2983.0,
+    "da": 8147.0,
+    "buybacks": 5650.0,
+    "acquisitions": 578.0,
+    "weighted_average_diluted_shares": 7466.0,
+    "cogs": 24043.0,
+    "interest_paid": null
+  },
+  "xbrl_exceptions": {
+    "fy.da": {
+      "reason": "Intet samlet D&A-tag: Depreciation 34.300 + AmortizationOfIntangibleAssets 4.700 = 39.000 mio. mod modellens 38.534 mio.; delsummen må ikke gættes.",
+      "period_end": "2026-06-30"
+    },
+    "ytd_current.da": {
+      "reason": "Intet samlet D&A-tag: Depreciation 34.300 + AmortizationOfIntangibleAssets 4.700 = 39.000 mio. mod modellens 38.534 mio.; delsummen må ikke gættes.",
+      "period_end": "2026-09-30"
+    },
+    "ytd_prior.da": {
+      "reason": "Intet samlet D&A-tag: Depreciation 34.300 + AmortizationOfIntangibleAssets 4.700 = 39.000 mio. mod modellens 38.534 mio.; delsummen må ikke gættes.",
+      "period_end": "2025-09-30"
+    },
+    "fy.acquisitions": {
+      "reason": "Intet standardtag/standardrække for acquisitions i det trimmede XBRL-udtræk.",
+      "period_end": "2026-06-30"
+    },
+    "ytd_current.acquisitions": {
+      "reason": "Intet standardtag/standardrække for acquisitions i det trimmede XBRL-udtræk.",
+      "period_end": "2026-09-30"
+    },
+    "ytd_prior.acquisitions": {
+      "reason": "Intet standardtag/standardrække for acquisitions i det trimmede XBRL-udtræk.",
+      "period_end": "2025-09-30"
+    }
+  }
+}

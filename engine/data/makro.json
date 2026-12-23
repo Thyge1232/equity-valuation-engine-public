@@ -1,0 +1,134 @@
+{
+ "_om": {
+  "BENCHMARK_RF_METADATA": [
+   "Fastlåst rentebenchmark (docs/macro_benchmarks.md §1). Kun brugeren ændrer disse."
+  ],
+  "STATUTORY_TAX_METADATA": [
+   "Lovbestemt selskabsskat til WACC-skatteskjold (overstyres af 'statutory_tax_rate')."
+  ],
+  "VALUTA_USD_METADATA": [
+   "Dateret kurstabel: USD pr. enhed, med 'fastsat' og 'kilde'. Bruges kun til størrelsesklassen i brb_klasse."
+  ]
+ },
+ "BENCHMARK_RF_METADATA": {
+  "USD": {
+   "rate": 0.05,
+   "benchmark": "10Y US Treasury",
+   "fastsat": "2026-09",
+   "status": "LAAST"
+  },
+  "EUR": {
+   "rate": 0.025,
+   "benchmark": "10Y German Bund",
+   "fastsat": "2026-09",
+   "status": "LAAST"
+  },
+  "DKK": {
+   "rate": 0.0265,
+   "benchmark": "10-årig dansk statsobligation",
+   "fastsat": "2026-09",
+   "status": "LAAST"
+  },
+  "GBP": {
+   "rate": 0.045,
+   "benchmark": "10Y Gilt",
+   "fastsat": "2026-09",
+   "status": "VEJLEDENDE"
+  },
+  "SEK": {
+   "rate": 0.025,
+   "benchmark": "10-årig svensk statsobligation",
+   "fastsat": "2026-09",
+   "status": "VEJLEDENDE"
+  },
+  "CHF": {
+   "rate": 0.01,
+   "benchmark": "10Y Eidgenosse",
+   "fastsat": "2026-09",
+   "status": "VEJLEDENDE"
+  },
+  "JPY": {
+   "rate": 0.0125,
+   "benchmark": "10Y JGB",
+   "fastsat": "2026-09",
+   "status": "VEJLEDENDE"
+  }
+ },
+ "STATUTORY_TAX_METADATA": {
+  "USD": {
+   "rate": 0.21,
+   "fastsat": "2026-09"
+  },
+  "EUR": {
+   "rate": 0.3,
+   "fastsat": "2026-09"
+  },
+  "DKK": {
+   "rate": 0.22,
+   "fastsat": "2026-09"
+  },
+  "GBP": {
+   "rate": 0.25,
+   "fastsat": "2026-09"
+  },
+  "SEK": {
+   "rate": 0.206,
+   "fastsat": "2026-09"
+  },
+  "CHF": {
+   "rate": 0.15,
+   "fastsat": "2026-09"
+  },
+  "JPY": {
+   "rate": 0.3,
+   "fastsat": "2026-09"
+  }
+ },
+ "VALUTA_USD_METADATA": {
+  "DKK": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/DKKUSD=X?range=5d&interval=1d",
+   "sha256": "0998ee67a46aff2e9352250b6e17557489452fd98696ad1bd7e4cc95ed5032a8",
+   "usd_pr_enhed": 0.1504
+  },
+  "EUR": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=5d&interval=1d",
+   "sha256": "d7f155959ae2faa8f985f3fade98eed250ac4dc436fa61c035c4b99fc317ca1d",
+   "usd_pr_enhed": 1.1241
+  },
+  "NTD": {
+   "alias": "TWD"
+  },
+  "TWD": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/TWDUSD=X?range=5d&interval=1d",
+   "sha256": "b3ab61d8b03365861a305302ce136473ca3a75fce7029898fb593248a01f7048",
+   "usd_pr_enhed": 0.0304
+  },
+  "GBP": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/GBPUSD=X?range=5d&interval=1d",
+   "sha256": "5bc2bc3c0a7138be47a0d04964799560fc4bfb744532200a67390f0340b2183b",
+   "usd_pr_enhed": 1.3233
+  },
+  "SEK": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/SEKUSD=X?range=5d&interval=1d",
+   "sha256": "de2815e5446eb0dcecba3adb99a3f87ce85bca7ee0937157790a17e8ae329e5a",
+   "usd_pr_enhed": 0.0997
+  },
+  "CHF": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/CHFUSD=X?range=5d&interval=1d",
+   "sha256": "75a73df0c094f3fc73e704c7bc6bbd7693096a5da247dbcc693e2d25469091fc",
+   "usd_pr_enhed": 1.1969
+  },
+  "JPY": {
+   "fastsat": "2026-11",
+   "kilde": "https://query1.finance.yahoo.com/v8/finance/chart/JPYUSD=X?range=5d&interval=1d",
+   "sha256": "75243933ca926a2ad5049d9fd791c7710ca137e24a1ca74fcef05dac0a1b6d6b",
+   "usd_pr_enhed": 0.0063
+  }
+ }
+}

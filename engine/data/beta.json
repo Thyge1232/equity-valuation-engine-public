@@ -1,0 +1,122 @@
+{
+ "_om": {
+  "BETA_BRANCHE_METADATA": [
+   "Bottom-up beta: Damodarans branche-beta ('Unlevered beta corrected for cash')."
+  ],
+  "SOFTWARE_BRANCHER": [
+   "Damodarans tre Software-rækker i branchetabellen; margin-loftet er 45 % for dem, ellers 40 %."
+  ],
+  "BETA_BRANCHE_METADATA_REGION": [
+   "Branchebeta fra samme region som ERP'en (Ke = rf + beta x ERP); mangler branchen, bruges USA's tabel."
+  ]
+ },
+ "SOFTWARE_BRANCHER": [
+  "Software (System & Application)",
+  "Software (Internet)",
+  "Software (Entertainment)"
+ ],
+ "_noter": {
+  "BETA_BRANCHE_METADATA": {
+   "Heathcare Information and Technology": "Damodarans egen stavefejl"
+  }
+ },
+ "BETA_BRANCHE_METADATA": {
+  "Advertising": {
+   "beta_unlevered": 1.01
+  },
+  "Bank (Money Center)": {
+   "beta_unlevered": 0.44,
+   "beta_levered": 0.76
+  },
+  "Building Materials": {
+   "beta_unlevered": 0.96
+  },
+  "Construction Supplies": {
+   "beta_unlevered": 1.05
+  },
+  "Drugs (Biotechnology)": {
+   "beta_unlevered": 1.08
+  },
+  "Drugs (Pharmaceutical)": {
+   "beta_unlevered": 0.92
+  },
+  "Entertainment": {
+   "beta_unlevered": 0.76
+  },
+  "Financial Svcs. (Non-bank & Insurance)": {
+   "beta_unlevered": 0.33,
+   "beta_levered": 0.97
+  },
+  "Healthcare Support Services": {
+   "beta_unlevered": 0.74
+  },
+  "Heathcare Information and Technology": {
+   "beta_unlevered": 1.02
+  },
+  "Information Services": {
+   "beta_unlevered": 0.76
+  },
+  "Power": {
+   "beta_unlevered": 0.31
+  },
+  "Retail (General)": {
+   "beta_unlevered": 0.78
+  },
+  "Semiconductor": {
+   "beta_unlevered": 1.5
+  },
+  "Shoe": {
+   "beta_unlevered": 1.0
+  },
+  "Software (Entertainment)": {
+   "beta_unlevered": 1.02
+  },
+  "Software (Internet)": {
+   "beta_unlevered": 1.59
+  },
+  "Software (System & Application)": {
+   "beta_unlevered": 1.25
+  },
+  "Transportation": {
+   "beta_unlevered": 0.71
+  }
+ },
+ "BETA_BRANCHE_METADATA_REGION": {
+  "EUROPA": {
+   "Drugs (Pharmaceutical)": {
+    "beta_unlevered": 1.0863233568429813,
+    "beta_levered": 1.174155293302082
+   },
+   "Financial Svcs. (Non-bank & Insurance)": {
+    "beta_unlevered": 0.41167230182039505,
+    "beta_levered": 1.0187030236738772
+   },
+   "Semiconductor": {
+    "beta_unlevered": 1.2164813554937137,
+    "beta_levered": 1.3221423252887106
+   },
+   "Transportation": {
+    "beta_unlevered": 0.5351793941288769,
+    "beta_levered": 0.7781998436435789
+   }
+  },
+  "EM": {
+   "Drugs (Pharmaceutical)": {
+    "beta_unlevered": 1.0503243645309164,
+    "beta_levered": 1.0508968757806738
+   },
+   "Financial Svcs. (Non-bank & Insurance)": {
+    "beta_unlevered": 0.4041432228424281,
+    "beta_levered": 0.698907800341391
+   },
+   "Semiconductor": {
+    "beta_unlevered": 1.9759034943373723,
+    "beta_levered": 1.944099307880918
+   },
+   "Transportation": {
+    "beta_unlevered": 0.7937991068388717,
+    "beta_levered": 1.0274933806010333
+   }
+  }
+ }
+}

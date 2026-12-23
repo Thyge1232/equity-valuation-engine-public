@@ -1,0 +1,24 @@
+{
+ "_om": {
+  "KONSENSUS_EPS_5Y": [
+   "Damodarans 'Expected Growth in EPS - Next 5 years' pr. branche; analytikerkonsensus, kun diagnose."
+  ]
+ },
+ "KONSENSUS_EPS_5Y": {
+  "Advertising": 0.0229,
+  "Construction Supplies": 0.0761,
+  "Drugs (Biotechnology)": 0.3808,
+  "Drugs (Pharmaceutical)": 0.1781,
+  "Entertainment": 0.0575,
+  "Financial Svcs. (Non-bank & Insurance)": 0.2202,
+  "Healthcare Support Services": 0.1257,
+  "Heathcare Information and Technology": 0.1117,
+  "Power": 0.096,
+  "Retail (General)": 0.1171,
+  "Semiconductor": 0.2288,
+  "Shoe": 0.073,
+  "Software (Entertainment)": 0.2055,
+  "Software (System & Application)": 0.2276,
+  "Transportation": 0.158
+ }
+}

@@ -1,0 +1,760 @@
+{
+  "cik": 789019,
+  "entityName": "MICROSOFT CORP",
+  "facts": {
+    "dei": {
+      "EntityCommonStockSharesOutstanding": {
+        "description": "Entity common stock shares outstanding",
+        "label": "Entity common stock shares outstanding",
+        "units": {
+          "shares": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-10-15",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 7430000000
+            }
+          ]
+        }
+      }
+    },
+    "msft": {
+      "ExtensionMetric": {
+        "description": "Extension metric outside us-gaap/dei",
+        "label": "Extension metric outside us-gaap/dei",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 999000000
+            }
+          ]
+        }
+      }
+    },
+    "us-gaap": {
+      "AccountsPayableCurrent": {
+        "description": "Accounts payable, current",
+        "label": "Accounts payable, current",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 42625000000
+            }
+          ]
+        }
+      },
+      "AccountsReceivableNetCurrent": {
+        "description": "Accounts receivable, net, current",
+        "label": "Accounts receivable, net, current",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 62084000000
+            }
+          ]
+        }
+      },
+      "CostOfRevenue": {
+        "description": "Cost of revenue",
+        "label": "Cost of revenue",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 106374000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 29720000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 24043000000
+            }
+          ]
+        }
+      },
+      "CustomNonGaapMetric": {
+        "description": "Custom non-GAAP metric",
+        "label": "Custom non-GAAP metric",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 1234000000
+            }
+          ]
+        }
+      },
+      "DepreciationDepletionAndAmortization": {
+        "description": "Depreciation, depletion and amortization",
+        "label": "Depreciation, depletion and amortization",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 38534000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 11744000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 8147000000
+            }
+          ]
+        }
+      },
+      "Goodwill": {
+        "description": "Goodwill",
+        "label": "Goodwill",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 119646000000
+            }
+          ]
+        }
+      },
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments": {
+        "description": "Income before income taxes",
+        "label": "Income before income taxes",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 165934000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 45953000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 34301000000
+            }
+          ]
+        }
+      },
+      "IncomeTaxExpenseBenefit": {
+        "description": "Income tax expense (benefit)",
+        "label": "Income tax expense (benefit)",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 32185000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 9324000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 6554000000
+            }
+          ]
+        }
+      },
+      "InterestPaidNet": {
+        "description": "Interest paid, net",
+        "label": "Interest paid, net",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "frame": "CY2026Q2",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 1500000000
+            }
+          ]
+        }
+      },
+      "InventoryNet": {
+        "description": "Inventory, net",
+        "label": "Inventory, net",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 1835000000
+            }
+          ]
+        }
+      },
+      "NetCashProvidedByUsedInOperatingActivities": {
+        "description": "Net cash provided by (used in) operating activities",
+        "label": "Net cash provided by (used in) operating activities",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 182935000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 58000000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 45057000000
+            }
+          ]
+        }
+      },
+      "NetIncomeLoss": {
+        "description": "Net income (loss)",
+        "label": "Net income (loss)",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 133749000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 36629000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 27747000000
+            }
+          ]
+        }
+      },
+      "OperatingIncomeLoss": {
+        "description": "Operating income (loss)",
+        "label": "Operating income (loss)",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 155237000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 45915000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 37961000000
+            }
+          ]
+        }
+      },
+      "PaymentsForRepurchaseOfCommonStock": {
+        "description": "Payments for repurchase of common stock",
+        "label": "Payments for repurchase of common stock",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 22271000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 4379000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 5650000000
+            }
+          ]
+        }
+      },
+      "PaymentsOfDividendsCommonStock": {
+        "description": "Payments of dividends, common stock",
+        "label": "Payments of dividends, common stock",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 26445000000
+            }
+          ]
+        }
+      },
+      "PaymentsToAcquireBusinessesNetOfCashAcquired": {
+        "description": "Payments to acquire businesses, net of cash acquired",
+        "label": "Payments to acquire businesses, net of cash acquired",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 1743000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 397000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 578000000
+            }
+          ]
+        }
+      },
+      "PaymentsToAcquirePropertyPlantAndEquipment": {
+        "description": "Payments to acquire property, plant and equipment",
+        "label": "Payments to acquire property, plant and equipment",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 115948000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 39367000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 19394000000
+            }
+          ]
+        }
+      },
+      "PropertyPlantAndEquipmentNet": {
+        "description": "Property, plant and equipment, net",
+        "label": "Property, plant and equipment, net",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 346844000000
+            },
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "val": 313076000000
+            }
+          ]
+        }
+      },
+      "RevenueFromContractWithCustomerExcludingAssessedTax": {
+        "description": "Revenue from contract with customer, excluding assessed tax",
+        "label": "Revenue from contract with customer, excluding assessed tax",
+        "units": {
+          "EUR": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 305000000000
+            },
+            {
+              "accn": "0000950170-26-000015",
+              "end": "2026-09-30",
+              "filed": "2026-11-05",
+              "form": "10-Q/A",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 83000000000
+            }
+          ],
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 331839000000
+            },
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2025-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2024-07-01",
+              "val": 281724000000
+            },
+            {
+              "accn": "0000950170-26-000008",
+              "end": "2026-03-31",
+              "filed": "2026-04-29",
+              "form": "10-Q",
+              "fp": "Q3",
+              "frame": "CY2026Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 231000000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 90000000000
+            },
+            {
+              "accn": "0000950170-26-000015",
+              "end": "2026-09-30",
+              "filed": "2026-11-05",
+              "form": "10-Q/A",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 92279000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 77673000000
+            }
+          ]
+        }
+      },
+      "ShareBasedCompensation": {
+        "description": "Share-based compensation",
+        "label": "Share-based compensation",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 12405000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 3134000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 2983000000
+            }
+          ]
+        }
+      },
+      "StockholdersEquity": {
+        "description": "Stockholders' equity",
+        "label": "Stockholders' equity",
+        "units": {
+          "USD": [
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "val": 470509000000
+            }
+          ]
+        }
+      },
+      "WeightedAverageNumberOfDilutedSharesOutstanding": {
+        "description": "Weighted average number of diluted shares outstanding",
+        "label": "Weighted average number of diluted shares outstanding",
+        "units": {
+          "shares": [
+            {
+              "accn": "0000950170-26-000001",
+              "end": "2026-06-30",
+              "filed": "2026-07-30",
+              "form": "10-K",
+              "fp": "FY",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 7453000000
+            },
+            {
+              "accn": "0000950170-26-000010",
+              "end": "2026-09-30",
+              "filed": "2026-10-28",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2027,
+              "start": "2026-07-01",
+              "val": 7446000000
+            },
+            {
+              "accn": "0000950170-25-000010",
+              "end": "2025-09-30",
+              "filed": "2025-10-30",
+              "form": "10-Q",
+              "fp": "Q1",
+              "fy": 2026,
+              "start": "2025-07-01",
+              "val": 7466000000
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "model": "model_MSFT.json",
+  "schema_version": 5,
+  "kernefelter": 41,
+  "bevist": 37,
+  "andel_bevist": 0.9024,
+  "uden_kolonnebevis": 0,
+  "ser_opdigtet_ud": [],
+  "svage_felter": [],
+  "kritiske_felter": 16,
+  "kritiske_ubeviste": [],
+  "hard_stops": 0,
+  "kurs": {
+    "status": "ingen_kvittering",
+    "kilde": false,
+    "dato": false,
+    "tolerance": false,
+    "model_kurs": 422.29,
+    "kvit_kurs": null,
+    "kvit_dato": null,
+    "kvit_kilde": null,
+    "hverdage": null,
+    "afvigelse": null,
+    "grund": "ingen kurskvittering (kurs_MSFT.json i modelmappen) - kursen kan ikke foeres tilbage til et opslag"
+  },
+  "model_sha256": "b81e47f33a68b6f534731d0e5a6197edebed093e5f15aa8625a73dee8fb82351",
+  "efterproevet": "2026-12-23T12:12:52+00:00",
+  "kildefiler": [
+    "fakta_MSFT.json"
+  ],
+  "kildefiler_sha256": {
+    "fakta_MSFT.json": "1cff6c2cc2b5d5c2256b6f8d6af1126c3bec9676c90f8e1acf8d6572d84189f3"
+  },
+  "raa_kilder": [],
+  "raa_kilder_grund": "ingen arkivmanifest for denne ticker",
+  "kildekontrol": {
+    "format": "kildekontrol/1",
+    "skema": 1,
+    "koersel": "sha256:105fea77e4fd646fbeb3df2e1f0d571dc3d47b017620302bdd7a0f76572fa27b"
+  }
+}

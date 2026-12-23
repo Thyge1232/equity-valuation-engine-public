@@ -1,0 +1,41 @@
+{
+  "model": "model_NVDA.json",
+  "schema_version": 5,
+  "kernefelter": 42,
+  "bevist": 40,
+  "andel_bevist": 0.9524,
+  "uden_kolonnebevis": 0,
+  "ser_opdigtet_ud": [],
+  "svage_felter": [],
+  "kritiske_felter": 16,
+  "kritiske_ubeviste": [],
+  "hard_stops": 0,
+  "kurs": {
+    "status": "ingen_kvittering",
+    "kilde": false,
+    "dato": false,
+    "tolerance": false,
+    "model_kurs": 123.28,
+    "kvit_kurs": null,
+    "kvit_dato": null,
+    "kvit_kilde": null,
+    "hverdage": null,
+    "afvigelse": null,
+    "grund": "ingen kurskvittering (kurs_NVDA.json i modelmappen) - kursen kan ikke foeres tilbage til et opslag"
+  },
+  "model_sha256": "d7cbe28f8cb3ea47108766e7f20de9057b02373c2d54add8c4e1c202a5383692",
+  "efterproevet": "2026-12-23T12:12:52+00:00",
+  "kildefiler": [
+    "fakta_NVDA.json"
+  ],
+  "kildefiler_sha256": {
+    "fakta_NVDA.json": "918aff3b5a4ebbb056013a057d9a84f00fe4da4432f9690ed491de6c1509f04a"
+  },
+  "raa_kilder": [],
+  "raa_kilder_grund": "ingen arkivmanifest for denne ticker",
+  "kildekontrol": {
+    "format": "kildekontrol/1",
+    "skema": 1,
+    "koersel": "sha256:6d8f135e7702639a73e47b6b3cd26969f771e0ad4552932f4e7bf52c81792927"
+  }
+}
